@@ -1,5 +1,7 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-### DATE: 
+### ASHRATHI S
+### REG NO : 212224230025
+### DATE: 30-11-2026
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
@@ -94,4 +96,9 @@ plt.show()
 
 ### Output:
 
+<img width="1137" height="849" alt="image" src="https://github.com/user-attachments/assets/1b7d3c7f-50e3-464d-b41b-cdb531ea9f72" />
+<img width="532" height="100" alt="image" src="https://github.com/user-attachments/assets/690552c5-a2a3-42a2-8071-572c06eb52ed" />
+
+
 ### Result:
+Thus the Link Analysis using HITS Algorithm using Python was implemented successfully.
